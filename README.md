@@ -1,4 +1,4 @@
-# Flight Inspection Planner (test version)
+# Flight Inspection Planner
 
 Not an official FAA app. The FAA has not reviewed or approved it.
 
