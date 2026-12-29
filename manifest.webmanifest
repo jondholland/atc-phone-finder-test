@@ -1,6 +1,6 @@
 {
- "name": "ATC phone finder TEST",
- "short_name": "ATC TEST",
+ "name": "Flight Inspection Planner",
+ "short_name": "FI Planner",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
